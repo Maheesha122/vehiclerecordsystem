@@ -1,0 +1,82 @@
+[
+  {
+    "type": "evaluation",
+    "accuracy": 0.48,
+    "precision": 0.5229357798165137,
+    "recall": 0.5229357798165137,
+    "f1_score": 0.5229357798165137,
+    "roc_auc": 0.4676378667204355,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:18:56"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.53,
+    "precision": 0.5,
+    "recall": 0.5638297872340425,
+    "f1_score": 0.53,
+    "roc_auc": 0.5564532316338819,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:19:00"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.535,
+    "precision": 0.53,
+    "recall": 0.5353535353535354,
+    "f1_score": 0.5326633165829145,
+    "roc_auc": 0.5384538453845384,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:19:48"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.465,
+    "precision": 0.5084745762711864,
+    "recall": 0.5504587155963303,
+    "f1_score": 0.5286343612334802,
+    "roc_auc": 0.47076318177235604,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:19:54"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.47,
+    "precision": 0.4205607476635514,
+    "recall": 0.5056179775280899,
+    "f1_score": 0.45918367346938777,
+    "roc_auc": 0.48724567263893104,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:19:55"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.43,
+    "precision": 0.4,
+    "recall": 0.5054945054945055,
+    "f1_score": 0.44660194174757284,
+    "roc_auc": 0.48150015122492185,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:19:57"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.535,
+    "precision": 0.5436893203883495,
+    "recall": 0.5490196078431373,
+    "f1_score": 0.5463414634146342,
+    "roc_auc": 0.4963985594237695,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:20:02"
+  },
+  {
+    "type": "evaluation",
+    "accuracy": 0.4,
+    "precision": 0.37168141592920356,
+    "recall": 0.46153846153846156,
+    "f1_score": 0.4117647058823529,
+    "roc_auc": 0.411987095473334,
+    "test_samples": 200,
+    "timestamp": "2025-08-27 23:21:43"
+  }
+]
